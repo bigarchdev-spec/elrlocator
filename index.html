@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELR Locator – ELR and mileage app for the UK railway, works offline</title>
+<meta name="description" content="ELR Locator shows your ELR, miles, chains and yards anywhere on the GB rail network from GPS, even with no signal. Search any ELR and mileage, see the line on a map. Free on iPhone.">
+<meta property="og:title" content="ELR Locator – your ELR and mileage, even with no signal">
+<meta property="og:description" content="ELR, miles and chains from GPS anywhere on the GB rail network. Works offline. Free on iPhone.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:type" content="website">
+<meta name="apple-itunes-app" content="app-id=6837362222">
+<link rel="icon" href="logo.png">
+<style>
+:root{--o:#F28C28;--bg:#111;--card:#1b1b1b;--t:#f2f2f2;--m:#a8a8a8}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--t);line-height:1.6}
+a{color:var(--o)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 8px;display:flex;align-items:center;gap:12px}
+header img{width:44px;height:44px;border-radius:10px}
+header b{font-size:20px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:24px 0 40px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:0 0 14px}
+h1 span{color:var(--o)}
+.lead{font-size:19px;color:var(--m);margin:0 0 24px}
+.btn{display:inline-block;background:var(--o);color:#1a1000;font-weight:600;text-decoration:none;padding:14px 22px;border-radius:12px;margin:0 8px 8px 0}
+.btn.alt{background:transparent;color:var(--t);border:1px solid #444}
+.hero img{width:100%;max-width:340px;justify-self:center;border-radius:18px}
+.stripe{height:6px;border-top:2px solid var(--o);border-bottom:2px solid var(--o);margin:0 0 40px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:48px}
+.feat div{background:var(--card);border-radius:14px;padding:18px}
+.feat h3{margin:0 0 6px;font-size:17px}
+.feat p{margin:0;color:var(--m);font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:48px}
+.shots img{width:100%;border-radius:14px}
+h2{font-size:26px;margin:0 0 16px}
+.faq details{background:var(--card);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{color:var(--m);margin:10px 0 0}
+footer{color:var(--m);font-size:13px;padding:40px 0;border-top:1px solid #2a2a2a;margin-top:48px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero img{max-width:280px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><img src="logo.png" alt="ELR Locator logo"><b>ELR Locator</b></header>
+
+<section class="hero">
+<div>
+<h1>Your <span>ELR and mileage</span>, even with no signal</h1>
+<p class="lead">ELR Locator shows the ELR, miles, chains and yards where you're standing, anywhere on the GB rail network. Built for track workers, examiners and anyone working lineside.</p>
+<a class="btn" href="https://apps.apple.com/app/id6837362222">Download on the App Store</a>
+<a class="btn alt" href="#android">Android – coming soon</a>
+</div>
+<img src="shot1.jpg" alt="ELR Locator live screen showing ELR DCL at 128 miles 19 chains">
+</section>
+<div class="stripe"></div>
+
+<section class="feat">
+<div><h3>Live ELR and mileage</h3><p>GPS turned into ELR, miles, chains and yards, with the likely track and grid reference.</p></div>
+<div><h3>Works offline</h3><p>The ELR data lives on your phone, so it keeps working in cuttings, tunnels and dead spots.</p></div>
+<div><h3>Search any location</h3><p>Type an ELR and mileage, such as DCL 129 55, and jump straight to it on the map.</p></div>
+<div><h3>Map of every line</h3><p>Tap any line on the map for its exact ELR and mileage. Save places and share them.</p></div>
+</section>
+
+<h2>Screenshots</h2>
+<section class="shots">
+<img src="shot2.jpg" alt="Map screen with ELR lines">
+<img src="shot3.jpg" alt="ELR Locator screen">
+<img src="shot4.jpg" alt="Search screen with ELR and mileage examples">
+</section>
+
+<h2>Questions</h2>
+<section class="faq">
+<details><summary>Is it free?</summary><p>Yes. Live ELR and mileage, search and the map are free. Pro adds extras such as satellite view, bridge and postcode search, and importing your own map layers.</p></details>
+<details><summary>Does it need signal?</summary><p>No. Your location comes from GPS and the ELR data is stored on the phone. Satellite imagery and postcode search need signal.</p></details>
+<details><summary>Is it on Android?</summary><p id="android">The Android version is with Google Play for review and should be out soon. Follow ELR Locator on Facebook, TikTok or YouTube to hear when it's live.</p></details>
+<details><summary>Can I rely on it for safety-critical work?</summary><p>No. ELR Locator is for reference only. Always check lineside and follow your company's procedures.</p></details>
+</section>
+
+<footer>
+<p>For reference only. Always check lineside. ELR Locator is an independent app and is not affiliated with or endorsed by Network Rail.</p>
+<p>Contact: <a href="mailto:bigarchdev@gmail.com">bigarchdev@gmail.com</a> · <a href="https://www.facebook.com/ELRLocator">Facebook</a> · <a href="https://www.tiktok.com/@elrlocator">TikTok</a> · <a href="https://www.youtube.com/@ELRLocator">YouTube</a></p>
+<p>© 2026 Big Arch Dev</p>
+</footer>
+</div>
+</body>
+</html>
