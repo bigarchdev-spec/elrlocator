@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Get ELR Locator</title>
-<meta name="description" content="Download ELR Locator, free on iPhone and Android. ELR and mileage in seconds, even with no signal.">
-<meta property="og:title" content="Get ELR Locator">
+<title>Get Offline ELR Rail Locator</title>
+<meta name="description" content="Download Offline ELR Rail Locator, free on iPhone and Android. Your ELR and mileage in seconds, even with no signal.">
+<meta property="og:title" content="Get Offline ELR Rail Locator">
 <meta property="og:description" content="ELR and mileage in seconds, even with no signal. Free on iPhone and Android.">
 <meta property="og:image" content="https://bigarchdev-spec.github.io/elrlocator/og.jpg">
 <style>
@@ -23,12 +23,26 @@
   small { display:block; margin-top:22px; color:#8d8d8d; font-size:12px; }
 </style>
 <script>
+  // ?src=youtube|facebook|tiktok|instagram|... tags the download so App Store Connect
+  // (Acquisition > Campaigns) and Play Console (acquisition reports) show which channel works.
   (function () {
+    var src = "web";
+    try {
+      var m = /[?&]src=([^&#]*)/.exec(location.search);
+      if (m) { src = decodeURIComponent(m[1]).toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 30) || "web"; }
+    } catch (e) {}
+    var ios = "https://apps.apple.com/app/apple-store/id6837362222?pt=129840508&ct=" + src + "&mt=8";
+    var android = "https://play.google.com/store/apps/details?id=com.railmileage.finder&referrer=" +
+      encodeURIComponent("utm_source=" + src + "&utm_medium=social&utm_campaign=get");
+    window.__elrLinks = { ios: ios, android: android };
     var ua = navigator.userAgent || "";
-    var ios = "https://apps.apple.com/gb/app/id6837362222";
-    var android = "https://play.google.com/store/apps/details?id=com.railmileage.finder";
     if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) { location.replace(ios); }
     else if (/Android/i.test(ua)) { location.replace(android); }
+    document.addEventListener("DOMContentLoaded", function () {
+      var a = document.getElementById("ios"), b = document.getElementById("and");
+      if (a) a.href = ios;
+      if (b) b.href = android;
+    });
   })();
 </script>
 </head>
@@ -36,10 +50,10 @@
 <div class="wrap">
   <div class="logo">ELR</div>
   <div class="bars"><div></div><div></div></div>
-  <h1>Get ELR Locator</h1>
-  <p>ELR and mileage in seconds, even with no signal.<br>Free on iPhone and Android.</p>
-  <a class="btn ios" href="https://apps.apple.com/gb/app/id6837362222">Download on the App Store</a>
-  <a class="btn and" href="https://play.google.com/store/apps/details?id=com.railmileage.finder">Get it on Google Play</a>
+  <h1>Get Offline ELR Rail Locator</h1>
+  <p>Your ELR and mileage in seconds, <b>even with no signal</b>.<br>Free on iPhone and Android.</p>
+  <a id="ios" class="btn ios" href="https://apps.apple.com/gb/app/id6837362222">Download on the App Store</a>
+  <a id="and" class="btn and" href="https://play.google.com/store/apps/details?id=com.railmileage.finder">Get it on Google Play</a>
   <small>For reference only, always check lineside. Not connected to Network Rail.</small>
 </div>
 </body>
