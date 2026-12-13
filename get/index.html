@@ -31,7 +31,7 @@
       var m = /[?&]src=([^&#]*)/.exec(location.search);
       if (m) { src = decodeURIComponent(m[1]).toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 30) || "web"; }
     } catch (e) {}
-    var ios = "https://apps.apple.com/app/apple-store/id6837362222?pt=129840508&ct=" + src + "&mt=8";
+    var ios = "https://apps.apple.com/gb/app/apple-store/id6837362222?pt=129840508&ct=" + src + "&mt=8";
     var android = "https://play.google.com/store/apps/details?id=com.railmileage.finder&referrer=" +
       encodeURIComponent("utm_source=" + src + "&utm_medium=social&utm_campaign=get");
     window.__elrLinks = { ios: ios, android: android };
