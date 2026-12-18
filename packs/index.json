@@ -9,11 +9,15 @@
  },
  "fr": {
   "version": "9e4c50b76358",
-  "bytes": 2740391
+  "bytes": 3486490
  },
  "nl": {
   "version": "468254236a27",
   "bytes": 863780
+ },
+ "pl": {
+  "version": "2be4e597be11",
+  "bytes": 3990821
  },
  "se": {
   "version": "0f70ed8ddaad",
@@ -21,6 +25,7 @@
  },
  "us": {
   "version": "d0c5cc2a7f22",
-  "bytes": 8714885
- }
+  "bytes": 9190439
+ },
+ "regions": []
 }
