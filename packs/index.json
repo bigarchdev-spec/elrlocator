@@ -7,6 +7,10 @@
   "version": "3e1ee52b4542",
   "bytes": 834308
  },
+ "de": {
+  "version": "01383c2a153d",
+  "bytes": 3716257
+ },
  "fr": {
   "version": "9e4c50b76358",
   "bytes": 3486490
@@ -27,5 +31,22 @@
   "version": "d0c5cc2a7f22",
   "bytes": 9190439
  },
- "regions": []
+ "regions": [
+  {
+   "code": "de",
+   "name": "Germany",
+   "line": "Strecke",
+   "unit": "km",
+   "lat": 51.2,
+   "lon": 10.4,
+   "box": [
+    47.2,
+    55.1,
+    5.8,
+    15.1
+   ],
+   "credit": "Track data \u00a9 OpenStreetMap contributors (ODbL)",
+   "official": false
+  }
+ ]
 }
