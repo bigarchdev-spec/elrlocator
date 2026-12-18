@@ -1,7 +1,11 @@
 {
+ "be": {
+  "version": "d96b0f818363",
+  "bytes": 438216
+ },
  "ch": {
   "version": "3e1ee52b4542",
-  "bytes": 563500
+  "bytes": 834308
  },
  "fr": {
   "version": "9e4c50b76358",
@@ -9,7 +13,11 @@
  },
  "nl": {
   "version": "468254236a27",
-  "bytes": 458465
+  "bytes": 863780
+ },
+ "se": {
+  "version": "0f70ed8ddaad",
+  "bytes": 913887
  },
  "us": {
   "version": "d0c5cc2a7f22",
